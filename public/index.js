@@ -46,7 +46,7 @@ form.addEventListener("submit", async (event) => {
 
 	const url = search(address.value, searchEngine.value);
 
-	let wispUrl = "wss://pretty-miracle-production.up.railway.app/";
+	let wispUrl = "https://wsip-server-production.up.railway.app/";
 	if ((await connection.getTransport()) !== "/libcurl/index.mjs") {
 		await connection.setTransport("/libcurl/index.mjs", [
 			{ websocket: wispUrl },
